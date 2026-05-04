@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumpleaño Ari</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Georgia", serif;
+      background: linear-gradient(135deg, #fff0f6, #ffe4ee, #fff8fb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .decoracion {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .item {
+      position: absolute;
+      font-size: 28px;
+      opacity: 0.75;
+      animation: flotar 7s ease-in-out infinite;
+    }
+
+    .item:nth-child(1) { top: 8%; left: 8%; }
+    .item:nth-child(2) { top: 15%; right: 10%; }
+    .item:nth-child(3) { top: 35%; left: 4%; }
+    .item:nth-child(4) { top: 60%; right: 6%; }
+    .item:nth-child(5) { bottom: 10%; left: 12%; }
+    .item:nth-child(6) { bottom: 8%; right: 14%; }
+    .item:nth-child(7) { top: 50%; left: 50%; }
+    .item:nth-child(8) { top: 78%; left: 45%; }
+
+    @keyframes flotar {
+      0%, 100% {
+        transform: translateY(0px) scale(1);
+      }
+      50% {
+        transform: translateY(-12px) scale(1.08);
+      }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1150px;
+      background: rgba(255, 255, 255, 0.93);
+      border: 3px solid #f7bfd4;
+      border-radius: 30px;
+      box-shadow: 0 12px 35px rgba(216, 143, 173, 0.25);
+      padding: 40px;
+      display: flex;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .texto {
+      flex: 1;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 54px);
+      color: #f3a6c4;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 8px rgba(243, 166, 196, 0.35);
+    }
+
+    h2 {
+      margin: 12px 0 0;
+      font-size: clamp(22px, 3vw, 30px);
+      font-style: italic;
+      font-weight: normal;
+      color: #b86c89;
+    }
+
+    .mensaje {
+      margin-top: 25px;
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.8;
+      color: #7a4e61;
+      padding: 0 10px;
+    }
+
+    .firma {
+      margin-top: 28px;
+      font-size: clamp(16px, 2vw, 20px);
+      color: #b05c7d;
+      font-weight: bold;
+    }
+
+    .adornos-texto {
+      margin-top: 15px;
+      font-size: 28px;
+      color: #f19bbd;
+    }
+
+    .foto {
+      width: 430px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 5px solid #f7bfd4;
+      box-shadow: 0 8px 22px rgba(216, 143, 173, 0.3);
+      flex-shrink: 0;
+      background: #ffeaf2;
+    }
+
+    .foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .card {
+        flex-direction: column;
+        padding: 28px;
+      }
+
+      .foto {
+        width: 100%;
+        max-width: 600px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 12px;
+      }
+
+      .card {
+        padding: 22px;
+        border-radius: 22px;
+        gap: 24px;
+      }
+
+      .adornos-texto {
+        font-size: 24px;
+      }
+
+      .item {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="decoracion">
+    <div class="item">💖</div>
+    <div class="item">🌸</div>
+    <div class="item">✨</div>
+    <div class="item">🌷</div>
+    <div class="item">💗</div>
+    <div class="item">🌹</div>
+    <div class="item">💐</div>
+    <div class="item">💕</div>
+  </div>
+
+  <div class="card">
+    <div class="texto">
+      <h1>FELIZ CUMPLEAÑO ARI</h1>
+      <h2>la mejor líder</h2>
+
+      <div class="mensaje">
+        Hoy celebramos a una persona muy especial, alguien que con su luz,
+        su dedicación y su hermosa forma de ser inspira a quienes la rodean.
+        Deseamos que este nuevo año de vida esté lleno de alegría, amor,
+        momentos inolvidables y muchos sueños cumplidos.
+        <br><br>
+        Que nunca te falten razones para sonreír, personas que te quieran
+        de verdad y bendiciones en cada paso que des. ¡Te mereces lo mejor
+        hoy y siempre!
+      </div>
+
+      <div class="adornos-texto">💖 🌸 ✨ 🌷 💕</div>
+
+      <div class="firma">
+        De parte de Alexa, Ami, Meli, Dai
+      </div>
+    </div>
+
+    <div class="foto">
+      <img src="foto-ari.png" alt="Foto de Ari" />
+    </div>
+  </div>
+</body>
+</html>
